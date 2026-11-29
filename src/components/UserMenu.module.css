@@ -1,0 +1,98 @@
+.container {
+  position: relative;
+  display: inline-block;
+}
+
+.trigger {
+  min-height: 36px;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #111827;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.trigger:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 50;
+  width: 180px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.item {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 0;
+  background: transparent;
+  color: #374151;
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.item:hover {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.danger {
+  color: #dc2626;
+}
+
+.danger:hover {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.dark .trigger {
+  border-color: #4b5563;
+  background: #111827;
+  color: #f3f4f6;
+}
+
+.dark .trigger:hover {
+  background: #1f2937;
+  border-color: #6b7280;
+}
+
+.dark .menu {
+  border-color: #374151;
+  background: #111827;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+}
+
+.dark .item {
+  color: #d1d5db;
+}
+
+.dark .item:hover {
+  background: #1f2937;
+  color: #ffffff;
+}
+
+.dark .danger {
+  color: #f87171;
+}
+
+.dark .danger:hover {
+  background: #450a0a;
+  color: #fca5a5;
+}
