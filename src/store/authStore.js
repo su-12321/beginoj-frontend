@@ -9,8 +9,8 @@ const useAuthStore = create((set) => ({
   fetchCurrentUser: async () => {
     try {
       const res = await request.get('/api/auth/me/')
-      set({ user: res.data, isLoading: false })
-      return res.data
+      set({ user: res, isLoading: false })
+      return res
     } catch (err) {
       set({ user: null, isLoading: false })
       return null
